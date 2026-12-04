@@ -492,3 +492,136 @@ footer p {
     }
 
 }
+
+
+/* =========================
+   WALL COLORS & PAINTING
+========================= */
+
+.wall-colors {
+    background: #faf9f6;
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.wall-colors .section-title {
+    margin-bottom: 35px;
+}
+
+.paint-icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.color-palette {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 26px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.color-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.07);
+    transition: 0.3s ease;
+}
+
+.color-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.color-preview {
+    width: 100%;
+    height: 150px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.color-preview.cream {
+    background: #eee2c9;
+}
+
+.color-preview.sage {
+    background: #a7b49f;
+}
+
+.color-preview.terracotta {
+    background: #c9826b;
+}
+
+.color-preview.sky {
+    background: #b8d1dc;
+}
+
+.color-preview.lavender {
+    background: #c9bdd2;
+}
+
+.color-preview.beige {
+    background: #d7c2a8;
+}
+
+.color-preview.olive {
+    background: #929879;
+}
+
+.color-preview.charcoal {
+    background: #494846;
+}
+
+.color-card h3 {
+    color: #302820;
+    font-size: 22px;
+    margin-bottom: 7px;
+}
+
+.color-card p {
+    color: #777777;
+    font-size: 17px;
+    margin: 0;
+}
+
+#selectedColor {
+    margin-top: 25px;
+    color: #604431;
+    font-size: 17px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .color-palette {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .color-palette {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .color-card {
+        padding: 12px;
+    }
+
+    .color-preview {
+        height: 110px;
+    }
+
+    .color-card h3 {
+        font-size: 17px;
+    }
+
+    .color-card p {
+        font-size: 14px;
+    }
+}
